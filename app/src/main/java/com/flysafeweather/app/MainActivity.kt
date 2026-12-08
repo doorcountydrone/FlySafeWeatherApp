@@ -310,7 +310,9 @@ fun TfrMapView(
                 myLocationButtonEnabled = true,
                 compassEnabled = true,
                 zoomControlsEnabled = true
-            )
+            ),
+            // Keep road map readable; dark app/system theme was making NORMAL look too dim
+            mapColorScheme = ComposeMapColorScheme.LIGHT
         ) {
             // Draw TFRs (only with valid coordinates so Wisconsin VIP TFRs etc. render correctly)
             tfrs.forEach { tfr ->
@@ -636,7 +638,9 @@ fun AirspaceMapView(
                 myLocationButtonEnabled = true,
                 compassEnabled = true,
                 zoomControlsEnabled = true
-            )
+            ),
+            // Keep road map readable; dark app/system theme was making NORMAL look too dim
+            mapColorScheme = ComposeMapColorScheme.LIGHT
         ) {
             // Draw circles for each airport's airspace
             displayAirports.forEach { airport ->
