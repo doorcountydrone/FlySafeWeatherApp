@@ -13,5 +13,5 @@ dependencyResolutionManagement {
     }
 }
 
-rootProject.name = "DoorCountyDroneWeatherApp"
+rootProject.name = "FlySafe Weather"
 include(":app")

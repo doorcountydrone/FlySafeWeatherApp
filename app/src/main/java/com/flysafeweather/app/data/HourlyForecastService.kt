@@ -176,7 +176,7 @@ class HourlyForecastService(private val context: Context) {
         
         // Add User-Agent header as required by NWS API
         val connection = URL(pointsUrl).openConnection() as java.net.HttpURLConnection
-        connection.setRequestProperty("User-Agent", "(Door County Drone Weather App, contact@doorcountydrone.app)")
+        connection.setRequestProperty("User-Agent", "(FlySafe Weather, contact@doorcountydrone.app)")
         connection.setRequestProperty("Accept", "application/json")
         
         val pointsResponse = connection.inputStream.bufferedReader().use { it.readText() }
@@ -189,7 +189,7 @@ class HourlyForecastService(private val context: Context) {
         // Then fetch the detailed forecast data
         Log.d(TAG, "Fetching forecast data...")
         val forecastConnection = URL(forecastGridUrl).openConnection() as java.net.HttpURLConnection
-        forecastConnection.setRequestProperty("User-Agent", "(Door County Drone Weather App, contact@doorcountydrone.app)")
+        forecastConnection.setRequestProperty("User-Agent", "(FlySafe Weather, contact@doorcountydrone.app)")
         forecastConnection.setRequestProperty("Accept", "application/json")
         
         val forecastResponse = forecastConnection.inputStream.bufferedReader().use { it.readText() }

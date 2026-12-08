@@ -102,7 +102,7 @@ class AirportService(private val context: Context) {
                 readTimeout = 10000
                 requestMethod = "GET"
                 setRequestProperty("Accept", "application/json")
-                setRequestProperty("User-Agent", "(Door County Drone Weather App, contact@doorcountydrone.app)")
+                setRequestProperty("User-Agent", "(FlySafe Weather, contact@doorcountydrone.app)")
             }
             
             if (connection.responseCode == 200) {

@@ -1,5 +1,7 @@
 # FlySafe Weather
 
+Canonical Android Studio project folder for **FlySafe Weather**.
+
 Android weather app for drone pilots and aviators: METAR decoding, NWS forecasts,
 TFR and controlled airspace awareness, GNSS satellite status, Kp index, and sunrise/sunset planning.
 

@@ -133,7 +133,7 @@ class MetarService(
                                 readTimeout = 10000
                                 requestMethod = "GET"
                                 setRequestProperty("Accept", "application/json, application/xml, text/plain")
-                                setRequestProperty("User-Agent", "DoorCountyDroneWeatherApp/1.0")
+                                setRequestProperty("User-Agent", "FlySafeWeather/1.0")
                             }
                             
                                 val responseCode = connection.responseCode
@@ -213,7 +213,7 @@ class MetarService(
                                     connectTimeout = 5000
                                     readTimeout = 5000
                                     requestMethod = "GET"
-                                    setRequestProperty("User-Agent", "DoorCountyDroneWeatherApp/1.0")
+                                    setRequestProperty("User-Agent", "FlySafeWeather/1.0")
                                 }
                                 
                                 if (testConnection.responseCode == HttpURLConnection.HTTP_OK) {

@@ -32,7 +32,7 @@ private val DarkColorScheme = darkColorScheme(
 )
 
 @Composable
-fun DoorCountyDroneWeatherAppTheme(
+fun FlySafeWeatherTheme(
     darkTheme: Boolean = isSystemInDarkTheme(),
     dynamicColor: Boolean = false, // Set to false to use our custom colors
     content: @Composable () -> Unit

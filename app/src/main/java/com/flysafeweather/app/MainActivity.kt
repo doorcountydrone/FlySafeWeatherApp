@@ -63,7 +63,7 @@ import com.flysafeweather.app.data.update.AppUpdateInstaller
 import com.flysafeweather.app.data.update.AvailableUpdate
 import com.flysafeweather.app.data.update.UpdatePromptStore
 import com.flysafeweather.app.ui.*
-import com.flysafeweather.app.ui.theme.DoorCountyDroneWeatherAppTheme
+import com.flysafeweather.app.ui.theme.FlySafeWeatherTheme
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.withContext
 import java.io.BufferedReader
@@ -1300,7 +1300,7 @@ fun MainScreen(
         }
     } else {
         // Default airport setup page
-        DoorCountyDroneWeatherAppTheme(darkTheme = isDarkTheme) {
+        FlySafeWeatherTheme(darkTheme = isDarkTheme) {
             Surface(
                 modifier = Modifier.fillMaxSize(),
                 color = MaterialTheme.colorScheme.background
@@ -1793,7 +1793,7 @@ fun WeatherPage(
         }
     }
 
-    DoorCountyDroneWeatherAppTheme(darkTheme = isDarkTheme) {
+    FlySafeWeatherTheme(darkTheme = isDarkTheme) {
         if (showMap) {
             TfrMapView(
                 currentLocation = currentLocation.value,
@@ -3650,7 +3650,7 @@ class MainActivity : ComponentActivity() {
                 showSplash = false
             }
 
-            DoorCountyDroneWeatherAppTheme {
+            FlySafeWeatherTheme {
                 Box(modifier = Modifier.fillMaxSize()) {
                     if (showLegalScreen) {
                         LegalScreen(onClose = { showLegalScreen = false })
